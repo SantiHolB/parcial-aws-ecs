@@ -1,0 +1,7 @@
+# Copia este archivo a terraform.tfvars y edítalo
+aws_region    = "us-east-1"
+github_repo   = "TU_USUARIO/TU_REPO"
+github_branch = "main"
+
+# ARN de la conexión GitHub ya autorizada (recomendado, ver paso 3 de la guía)
+github_connection_arn = ""
